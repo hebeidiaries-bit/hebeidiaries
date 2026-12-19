@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" fill="#F6EEDD"/>
+<circle cx="670" cy="110" r="120" fill="#F4D9C9" opacity=".55"/>
+<circle cx="90" cy="470" r="160" fill="#F4D9C9" opacity=".35"/>
+<path d="M0 420 Q200 340 400 410 T800 390 V560 H0 Z" fill="#F4D9C9" opacity=".45"/>
+<rect x="520" y="330" width="190" height="150" rx="18" fill="#FFFDF9" stroke="#E9E0D2" stroke-width="3"/><text x="615" y="425" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#4E7360">¥</text>
+<text x="60" y="250" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#3C4A43">China Daily Life</text>
+<text x="60" y="300" font-family="Arial,sans-serif" font-size="22" fill="#5c6f63">Starter Pack · PDF guide</text>
+<text x="60" y="520" font-family="Georgia,serif" font-size="22" fill="#5c6f63">Hebei Diaries</text>
+</svg>

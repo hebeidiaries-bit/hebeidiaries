@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" fill="#F5EFE2"/>
+<circle cx="670" cy="110" r="120" fill="#F4D9C9" opacity=".55"/>
+<circle cx="90" cy="470" r="160" fill="#F4D9C9" opacity=".35"/>
+<path d="M0 420 Q200 340 400 410 T800 390 V560 H0 Z" fill="#F4D9C9" opacity=".45"/>
+<circle cx="620" cy="390" r="86" fill="#9DBBA6" opacity=".8"/><text x="620" y="415" text-anchor="middle" font-family="Georgia,serif" font-size="56" fill="#FFFDF9">HD</text>
+<text x="60" y="250" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#3C4A43">All-Access Pass</text>
+<text x="60" y="300" font-family="Arial,sans-serif" font-size="22" fill="#5c6f63">Every guide · one year</text>
+<text x="60" y="520" font-family="Georgia,serif" font-size="22" fill="#5c6f63">Hebei Diaries</text>
+</svg>

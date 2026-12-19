@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://liulin54678-sketch.github.io/hebeidiaries/sitemap.xml

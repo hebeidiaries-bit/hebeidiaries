@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" fill="#F3EFE6"/>
+<circle cx="670" cy="110" r="120" fill="#DCE9DF" opacity=".55"/>
+<circle cx="90" cy="470" r="160" fill="#DCE9DF" opacity=".35"/>
+<path d="M0 420 Q200 340 400 410 T800 390 V560 H0 Z" fill="#DCE9DF" opacity=".45"/>
+<rect x="530" y="300" width="180" height="190" rx="16" fill="#FFFDF9" stroke="#E9E0D2" stroke-width="3"/><line x1="552" y1="350" x2="688" y2="350" stroke="#DCE9DF" stroke-width="6"/><line x1="552" y1="390" x2="688" y2="390" stroke="#F1E6D4" stroke-width="6"/><line x1="552" y1="430" x2="640" y2="430" stroke="#F1E6D4" stroke-width="6"/>
+<text x="60" y="250" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#3C4A43">China Travel</text>
+<text x="60" y="300" font-family="Arial,sans-serif" font-size="22" fill="#5c6f63">Planner · printable templates</text>
+<text x="60" y="520" font-family="Georgia,serif" font-size="22" fill="#5c6f63">Hebei Diaries</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEAF0"/><stop offset="1" stop-color="#F7EEE0"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<circle cx="610" cy="140" r="66" fill="#FAEDC4"/>
+<ellipse cx="180" cy="540" rx="420" ry="190" fill="#C9DCCB"/>
+<ellipse cx="660" cy="570" rx="430" ry="200" fill="#B7D0B9"/>
+<rect x="0" y="470" width="800" height="130" fill="#F1E6D4"/>
+<g fill="#8FAE9B"><rect x="70" y="360" width="58" height="120"/><rect x="138" y="330" width="44" height="150"/><rect x="192" y="380" width="64" height="100"/></g>
+<g fill="#5C816C"><rect x="500" y="350" width="56" height="130"/><rect x="566" y="315" width="46" height="165"/><rect x="622" y="370" width="70" height="110"/><rect x="702" y="340" width="42" height="140"/></g>
+<g fill="#FAEDC4"><rect x="516" y="368" width="12" height="14"/><rect x="582" y="336" width="12" height="14"/><rect x="642" y="390" width="12" height="14"/></g>
+<rect x="330" y="508" width="150" height="16" rx="8" fill="#E4C9B4"/>
+<path d="M360 470 h60 a26 26 0 0 1 -60 0 z" fill="#FFFDF9" stroke="#E9E0D2" stroke-width="3"/>
+<path d="M448 478 q26 -18 40 -2" fill="none" stroke="#9DBBA6" stroke-width="6" stroke-linecap="round"/>
+<text x="40" y="70" font-family="Georgia,serif" font-size="30" fill="#4E7360" opacity=".85">Hebei Diaries</text>
+</svg>

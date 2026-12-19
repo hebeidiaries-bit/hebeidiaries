@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" fill="#F7F0E3"/>
+<circle cx="670" cy="110" r="120" fill="#FAEDC4" opacity=".55"/>
+<circle cx="90" cy="470" r="160" fill="#FAEDC4" opacity=".35"/>
+<path d="M0 420 Q200 340 400 410 T800 390 V560 H0 Z" fill="#FAEDC4" opacity=".45"/>
+<path d="M520 460 L520 370 L560 370 L560 340 L600 340 L600 380 L640 380 L640 320 L680 320 L680 460 Z" fill="#9DBBA6"/><circle cx="640" cy="300" r="26" fill="#F4D9C9"/>
+<text x="60" y="250" font-family="Georgia,serif" font-size="52" font-weight="700" fill="#3C4A43">Hebei City Guide</text>
+<text x="60" y="300" font-family="Arial,sans-serif" font-size="22" fill="#5c6f63">Pocket guide · PDF</text>
+<text x="60" y="520" font-family="Georgia,serif" font-size="22" fill="#5c6f63">Hebei Diaries</text>
+</svg>
